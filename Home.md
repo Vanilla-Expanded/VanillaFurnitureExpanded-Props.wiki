@@ -38,5 +38,5 @@ Well, then you need to understand how the props are structured. Basically, you'l
 
 # Other things
 
-1- There is some extra functionality you can add to your props [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Other-things)
+There is some extra functionality you can add to your props [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Other-things)
 
