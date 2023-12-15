@@ -30,9 +30,9 @@ Well, then you need to understand how the props are structured. Basically, you'l
 
 # Step by step
 
-1- First of all, you will need to create the category, a PropCategoryDef, where the props will appear. This shows you all the fields your XML will need.
+1- First of all, you will need to create the category, a PropCategoryDef, where the props will appear. [This](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/PropCategoryDef) shows you all the fields your XML will need.
 
-2- Second, you will need to create a ThingDef for your prop. There are a few things you'll need to consider when making a prop, and we go over the details here.
+2- Second, you will need to create a ThingDef for your prop. There are a few things you'll need to consider when making a prop, and we go over the details [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//ThingDef).
 
-3- Finally, you'll need to make a PropDef, which links the ThingDef with the PropCategoryDef, as well as adds a few useful fields to organize the props and give some more functionality. All its details are here.
+3- Finally, you'll need to make a PropDef, which links the ThingDef with the PropCategoryDef, as well as adds a few useful fields to organize the props and give some more functionality. All its details are [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//PropDef).
 
