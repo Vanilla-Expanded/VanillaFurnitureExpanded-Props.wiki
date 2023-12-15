@@ -6,7 +6,7 @@
 * [PropDef](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/PropDef)
 
 # Other things
-* [Other things](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Otherthings)
+* [Other things](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Other-things)
   * [useMatsInsteadOfSilver](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/useMatsInsteadOfSilver)
   * [researchPrerequisites](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/researchPrerequisites)
   * [Building_VehicleWithTurret](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Building_VehicleWithTurret)
