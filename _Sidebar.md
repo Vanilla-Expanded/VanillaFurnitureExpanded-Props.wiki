@@ -6,4 +6,4 @@
 * [PropDef](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//PropDef)
 
 # Other things
-* [LayoutVariationsWithName](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//LayoutVariationsWithName)
+* [Other things](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//Otherthings)
