@@ -8,3 +8,7 @@
 # Other things
 * [Other things](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Otherthings)
   * [useMatsInsteadOfSilver](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/useMatsInsteadOfSilver)
+  * [researchPrerequisites](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/researchPrerequisites)
+  * [Building_VehicleWithTurret](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Building_VehicleWithTurret)
+  * [CompAttachEffecter](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/CompAttachEffecter)
+  * [CompMoteReleaser](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/CompMoteReleaser)
