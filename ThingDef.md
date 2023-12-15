@@ -2,7 +2,7 @@
 
 You will need to create a ThingDef for the object itself. We recommend making objects that don't have much of a gameplay impact, though some of it is unavoidable and you should warn your mod users that cheesing the game by using props is mostly unavoidable.
 
-Though this mod itself doesn't use them, we have added options to add props that have to be built by the colonists using real materials instead of silver (similar to how the mod worked before) as well as for adding props that need a research project to be finished. You also have a comp for spawning an overlay in the prop, as well as making mote and effecter spawners. All those are explained in this section here.
+Though this mod itself doesn't use them, we have added options to add props that have to be built by the colonists using real materials instead of silver (similar to how the mod worked before) as well as for adding props that need a research project to be finished. You also have a comp for spawning an overlay in the prop, as well as making mote and effecter spawners. All those are explained in this section [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//Otherthings).
 
 # Example
 
