@@ -51,4 +51,4 @@ Note several things:
 
 * No costList. The prop should have no costList
 * No designationCategory.
-* <WorkToBuild>0</WorkToBuild> **THIS IS CRITICAL**, you'll get errors otherwise
+* ```<WorkToBuild>0</WorkToBuild>``` **THIS IS CRITICAL**, you'll get errors otherwise
