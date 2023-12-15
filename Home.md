@@ -36,3 +36,7 @@ Well, then you need to understand how the props are structured. Basically, you'l
 
 3- Finally, you'll need to make a PropDef, which links the ThingDef with the PropCategoryDef, as well as adds a few useful fields to organize the props and give some more functionality. All its details are [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki//PropDef).
 
+# Other things
+
+1- There is some extra functionality you can add to your props [here](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Other-things)
+
