@@ -4,9 +4,9 @@ If you set the boolean useMatsInsteadOfSilver in your PropDef to true, this will
 
 Besides setting useMatsInsteadOfSilver on the PropDef to true, you **need ** to:
 
-1- Set a costList on your ThingDef
-2- Set a designationCategory on your ThingDef
-3- Optionally, set a WorkToBuild greater than 0
+1. Set a costList on your ThingDef
+2. Set a designationCategory on your ThingDef
+3. Optionally, set a WorkToBuild greater than 0
 
 And then, the game CHEATS by popping the prop in its designationCategory! Oh, then I won't set up a designationCategory , you say, and then the game craps the bed when trying to build the prop... 
 
