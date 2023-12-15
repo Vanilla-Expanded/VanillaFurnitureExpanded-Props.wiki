@@ -7,4 +7,4 @@
 
 # Other things
 * [Other things](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Otherthings)
-  *[useMatsInsteadOfSilver](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/useMatsInsteadOfSilver)
+ *[useMatsInsteadOfSilver](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/useMatsInsteadOfSilver)
