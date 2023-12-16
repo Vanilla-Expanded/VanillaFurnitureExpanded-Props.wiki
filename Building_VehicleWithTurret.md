@@ -6,7 +6,7 @@ With the current system, painting the main prop paints the overlay too.
 
 Things you need to do:
 
-1. Set a costList on your ThingDef
+1. Add ```xml <thingClass>VFEProps.Building_VehicleWithTurret</thingClass>``` to your prop ThingDef 
 2. Set a designationCategory on your ThingDef
 3. Optionally, set a WorkToBuild greater than 0
 
