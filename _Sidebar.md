@@ -12,3 +12,4 @@
   * [Building_VehicleWithTurret](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Building_VehicleWithTurret)
   * [CompAttachEffecter](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/CompAttachEffecter)
   * [CompMoteReleaser](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/CompMoteReleaser)
+* [Silver calculation](https://github.com/Vanilla-Expanded/VanillaFurnitureExpanded-Props/wiki/Silver-calculation)
