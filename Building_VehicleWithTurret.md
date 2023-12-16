@@ -2,7 +2,7 @@
 
 By using a custom building class and a mod extension, you can make props that display with a static image overlay on them. At the moment this is useful for vehicles, as they have separate graphics for the chassis and the turrets.
 
-With the current system painting the main prop paints the overlay too.
+With the current system, painting the main prop paints the overlay too.
 
 Things you need to do:
 
