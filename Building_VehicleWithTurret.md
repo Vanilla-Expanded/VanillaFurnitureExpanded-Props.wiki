@@ -6,28 +6,28 @@ With the current system, painting the main prop paints the overlay too.
 
 Things you need to do:
 
-1. Add ```xml <thingClass>VFEProps.Building_VehicleWithTurret</thingClass>``` to your prop ThingDef 
-2. Set a designationCategory on your ThingDef
-3. Optionally, set a WorkToBuild greater than 0
-
-And then, the game CHEATS by popping the prop in its designationCategory! Oh, then I won't set up a designationCategory , you say, and then the game craps the bed when trying to build the prop... 
-
-So we came up with a new def, HiddenDesignatorsDef, that hides items from architect categories, so they only appear in the Build prop window
+1. Add ```<thingClass>VFEProps.Building_VehicleWithTurret</thingClass>``` to your prop ThingDef 
+2. Add ```<drawerType>RealtimeOnly</drawerType>``` to your prop ThingDef 
+3. Add ```<tickerType>Normal</tickerType>``` to your prop ThingDef 
+4. Add the mod extension to your prop ThingDef, as seen below
 
 # Example
 
-An example HiddenDesignatorsDef. Just make a new defname and change ItemX for your props ThingDefs defnames.
+besides setting the three XML fields described above, you need to add the mod extension that actually tells the class what graphic data to load and how:
 
 ```xml
-
-<VFEProps.HiddenDesignatorsDef>
-	<defName>Example_HiddenDesignators</defName>
-	<hiddenDesignators>					
-		<li>Item1</li>
-		<li>Item2</li>
-		<li>Item3</li>	
-	</hiddenDesignators>							
-</VFEProps.HiddenDesignatorsDef>
+<modExtensions>
+	<li Class="VFEProps.DrawTurretExtension">
+		<turretToDraw>Things/Vehicles/Tier1/Tier1_FlamerTank/Tier1_FlamerTank_CannonTop</turretToDraw>
+		<drawSize>(3,3)</drawSize>
+		<offset>
+			<north>(-0.05, 0.2)</north>
+			<south>(-0.02, 0.2)</south>
+			<east>(-0.02, 0.4)</east>
+			<west>(0.02, 0.4)</west>
+		</offset>
+	</li>
+</modExtensions>
 ```
 
 Note that these HiddenDesignatorsDefs would do absolutely nothing for props without useMatsInsteadOfSilver set to true
