@@ -8,13 +8,13 @@ Besides setting useMatsInsteadOfSilver on the PropDef to true, you **need ** to:
 2. Set a designationCategory on your ThingDef
 3. Optionally, set a WorkToBuild greater than 0
 
-And then, the game CHEATS by popping the prop in its designationCategory! Oh, then I won't set up a designationCategory , you say, and then the game craps the bed when trying to build the prop... 
+And then, the game CHEATS by popping the prop in its designationCategory on the architect menu! Oh, then I won't set up a designationCategory , you say, and then the game craps the bed when trying to build the prop... 
 
 So we came up with a new def, HiddenDesignatorsDef, that hides items from architect categories, so they only appear in the Build prop window
 
 # Example
 
-An example HiddenDesignatorsDef. Just make a new defname and change ItemX for your props ThingDefs defnames.
+An example HiddenDesignatorsDef. Just make a new defname and change ItemX for your props ThingDefs defnames that you want to only appear on the Build prop window.
 
 ```xml
 
