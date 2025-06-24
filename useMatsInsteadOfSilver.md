@@ -18,14 +18,14 @@ An example HiddenDesignatorsDef. Just make a new defname and change ItemX for yo
 
 ```xml
 
-<VFEProps.HiddenDesignatorsDef>
+<VEF.Buildings.HiddenDesignatorsDef>
 	<defName>Example_HiddenDesignators</defName>
 	<hiddenDesignators>					
 		<li>Item1</li>
 		<li>Item2</li>
 		<li>Item3</li>	
 	</hiddenDesignators>							
-</VFEProps.HiddenDesignatorsDef>
+</VEF.Buildings.HiddenDesignatorsDef>
 ```
 
 Note that these HiddenDesignatorsDefs would do absolutely nothing for props without useMatsInsteadOfSilver set to true
